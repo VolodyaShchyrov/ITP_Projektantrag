@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 780" width="800" height="780" style="background:#fff; font-family:Arial, sans-serif;">
+  <defs>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <circle cx="400" cy="42" r="12" fill="#0F172A"/>
+  <line x1="400" y1="54" x2="400" y2="85" stroke="#334155" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <rect x="250" y="85" width="300" height="45" rx="8" fill="#F0F7FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="260" y="113" font-size="13" font-weight="bold" fill="#0F172A">Lernende Person: Menü 'Verwaltung' wählen</text>
+  <line x1="400" y1="130" x2="400" y2="165" stroke="#334155" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <rect x="240" y="165" width="320" height="50" rx="8" fill="#F0F7FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="255" y="188" font-size="13" font-weight="bold" fill="#0F172A">Lernende Person: Fachgebiet / Datei wählen</text>
+  <text x="285" y="206" font-size="11" fill="#64748B">(z. B. SEW-Begriffe oder Englisch)</text>
+  <line x1="400" y1="215" x2="400" y2="250" stroke="#334155" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <rect x="230" y="250" width="340" height="55" rx="8" fill="#F0F7FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="245" y="274" font-size="13" fill="#0F172A">System: JSON-/CSV-Datei parsen &amp; prüfen</text>
+  <text x="260" y="293" font-size="11" fill="#64748B">(Prüfung auf Begriff, Definition, Kategorie)</text>
+  <line x1="400" y1="305" x2="400" y2="345" stroke="#334155" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <polygon points="400,345 430,375 400,405 370,375" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+
+  <!-- Right: valid -->
+  <line x1="430" y1="375" x2="620" y2="375" stroke="#334155" stroke-width="2"/>
+  <line x1="620" y1="375" x2="620" y2="430" stroke="#334155" stroke-width="2" marker-end="url(#arrow2)"/>
+  <text x="440" y="365" font-size="12" font-weight="bold" fill="#16A34A">[Datei gültig &amp; &gt;= 4 Einträge]</text>
+  <rect x="490" y="430" width="260" height="60" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <text x="505" y="454" font-size="12" fill="#0F172A">System: Wörterbuch im Model laden,</text>
+  <text x="505" y="474" font-size="12" fill="#0F172A">Erfolgsmeldung anzeigen &amp; aktivieren</text>
+
+  <!-- Left: invalid -->
+  <line x1="370" y1="375" x2="180" y2="375" stroke="#334155" stroke-width="2"/>
+  <line x1="180" y1="375" x2="180" y2="430" stroke="#334155" stroke-width="2" marker-end="url(#arrow2)"/>
+  <text x="210" y="365" font-size="12" font-weight="bold" fill="#DC2626">[Format ungültig / leer]</text>
+  <rect x="50" y="430" width="260" height="60" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="65" y="454" font-size="12" fill="#0F172A">System: Fehlermeldung ausgeben,</text>
+  <text x="65" y="474" font-size="12" fill="#0F172A">vorherigen Katalog aktiv lassen</text>
+
+  <!-- Merge -->
+  <line x1="180" y1="490" x2="180" y2="540" stroke="#334155" stroke-width="2"/>
+  <line x1="180" y1="540" x2="380" y2="540" stroke="#334155" stroke-width="2"/>
+  <line x1="620" y1="490" x2="620" y2="540" stroke="#334155" stroke-width="2"/>
+  <line x1="620" y1="540" x2="420" y2="540" stroke="#334155" stroke-width="2"/>
+  <polygon points="400,525 420,540 400,555 380,540" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+  <line x1="400" y1="555" x2="400" y2="600" stroke="#334155" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <rect x="240" y="600" width="320" height="50" rx="8" fill="#F0F7FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="250" y="630" font-size="13" fill="#0F172A">System: Hauptmenü mit aktiver Auswahl anzeigen</text>
+  <line x1="400" y1="650" x2="400" y2="700" stroke="#334155" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <circle cx="400" cy="716" r="16" fill="#fff" stroke="#0F172A" stroke-width="2"/>
+  <circle cx="400" cy="716" r="10" fill="#0F172A"/>
+</svg>
